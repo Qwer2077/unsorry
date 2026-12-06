@@ -1,0 +1,8 @@
+𝔸5.1.run.putnam-1967-b2.codex.20261206t225421035988z-88be0db2@2026-12-06
+γ≔unsorry.proof.run
+⟦Ω:Run⟧{id≜20261206t225421035988z-88be0db2; goal≜putnam-1967-b2; agent≜codex; outcome≜proved}
+⟦Π:Provenance⟧{solver≜Qwer2077; provider≜codex}
+⟦Γ:Goal⟧{goal≜putnam-1967-b2}
+⟦Λ:Metrics⟧{attempts≜2; solve_s≜259; ended≜2026-12-06T22:57:49Z}
+⟦Σ:Artifact⟧{sha≜60328afda912c3536e73bbf9e911b9060be44ef9eecbc3b54d69fb7ffbc37740}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
